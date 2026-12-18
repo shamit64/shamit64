@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shamit-reddy-347438380/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/shamitreddy/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:reddyshamit@gmail.com"><img src="https://img.shields.io/badge/Email-reddyshamit%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/shamit64?tab=repositories"><img src="https://img.shields.io/badge/All_projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="All projects"/></a>
 </p>
@@ -23,7 +23,7 @@ I'm a B.Tech Information Technology student at **Mahatma Gandhi Institute of Tec
 
 - 🔭 **Building:** [RepoRescue](https://github.com/shamit64/RepoRescue), a zero-dependency CLI that grades a repository's health
 - 🌱 **Learning:** PostgreSQL performance, API design and cloud deployment
-- 🧩 **Interested in:** computer networks and cloud systems
+- 🧩 **Interested in:** computer networks, cloud systems and security
 - 💼 **Looking for:** software engineering internships (backend / full-stack)
 
 <br/>
@@ -35,6 +35,8 @@ I'm a B.Tech Information Technology student at **Mahatma Gandhi Institute of Tec
 ### 📚 [MangaForEver](https://github.com/shamit64/Manga-Platform-MangaForEver)
 
 **A full-stack platform for discovering, tracking and reviewing manga, manhwa and manhua, backed by a real catalog imported from AniList.**
+
+**[Live demo →](https://manga-platform-manga-for-ever-u3cr.vercel.app)**
 
 <a href="https://github.com/shamit64/Manga-Platform-MangaForEver">
   <img src="https://raw.githubusercontent.com/shamit64/Manga-Platform-MangaForEver/main/docs/screenshots/home.png" width="100%" alt="MangaForEver home page"/>
@@ -122,8 +124,8 @@ Top fixes:
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
 <img src="https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="REST API"/>
 
-- Flask REST endpoints to upload, list, download, search and delete files
-- Dashboard with drag-and-drop upload, file sizes and upload times
+- Upload by drag-and-drop or file picker, then search, download and delete
+- Safe file handling: cleaned file names, size limits, delete by POST only
 
 </td>
 <td width="50%" valign="top">
@@ -137,7 +139,37 @@ Top fixes:
 
 - Learns which MAC address lives on which of its 4 ports
 - Forwards known frames, floods unknown and broadcast ones, drops same-port traffic
-- Interactive CLI to send frames and inspect the MAC table
+- Interactive CLI with input checks, 12 automated tests and CI
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔐 [Failed-Login Intrusion Detection System](https://github.com/shamit64/Failed-Login-Intrusion-Detection-System)
+
+*Catches attackers guessing their way into a server*
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Cybersecurity-DC2626?style=flat-square&logo=letsencrypt&logoColor=white" alt="Cybersecurity"/>
+
+- Reads SSH, PAM and app logs and flags brute force, password spraying and targeted attacks
+- Raises a critical alert when a flagged IP then logs in successfully
+- Sliding time window keeps false positives low; 16 tests, CI on Linux and Windows
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧠 Final-year research
+
+*AI-generated training images for tumor detection*
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/Diffusion_models-6D28D9?style=flat-square" alt="Diffusion models"/>
+
+- Uses diffusion models to generate pathology images with matching tumor labels
+- Goal: better tumor detection when only a little hand-labelled data is available
+- In progress at MGIT (B.Tech final-year project)
 
 </td>
 </tr>
@@ -189,7 +221,7 @@ A portal where recruiters post jobs and candidates apply and track their applica
 
 <p align="center">
   <b>Hiring for an internship, or want to build something together?</b><br/>
-  <a href="https://www.linkedin.com/in/shamit-reddy-347438380/">Message me on LinkedIn</a> or <a href="mailto:reddyshamit@gmail.com">send me an email</a>.
+  <a href="https://www.linkedin.com/in/shamitreddy/">Message me on LinkedIn</a> or <a href="mailto:reddyshamit@gmail.com">send me an email</a>.
 </p>
 
 <p align="center">
